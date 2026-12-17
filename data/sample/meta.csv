@@ -1,0 +1,4 @@
+Campaign name,Amount spent (USD),Result indicator,Results
+demo sales a,120,actions:offsite_conversion.fb_pixel_purchase,24
+demo sales b,90,actions:offsite_conversion.fb_pixel_purchase,0
+demo awareness,30,reach,2000

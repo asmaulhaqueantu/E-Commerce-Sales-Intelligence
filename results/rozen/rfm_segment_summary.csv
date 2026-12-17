@@ -1,0 +1,9 @@
+Segment,Customers,Avg_Recency_days,Avg_Frequency,Avg_Monetary_BDT,Total_Revenue_BDT,Customer_Share_%,Revenue_Share_%
+Champions,342,94.6,3.6,7441.1,2544866.8,14.6,27.0
+Loyal Customers,493,184.2,2.4,4982.4,2456302.6,21.0,26.1
+At Risk,450,544.5,2.4,5247.3,2361289.2,19.2,25.1
+Hibernating,266,610.7,1.2,2347.6,624457.4,11.3,6.6
+New Customers,326,93.6,1.0,1908.6,622192.2,13.9,6.6
+Need Attention,207,254.2,1.1,1946.5,402919.9,8.8,4.3
+Lost,221,659.9,1.0,1356.2,299727.0,9.4,3.2
+Potential Loyalists,39,106.9,2.0,2521.2,98327.2,1.7,1.0

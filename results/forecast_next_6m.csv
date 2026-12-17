@@ -1,0 +1,7 @@
+month,forecast_bdt,lower_95_bdt,upper_95_bdt,model
+2026-12,363897.8801111052,,,Holt_Winters_Damped
+2027-01,355786.8129339247,,,Holt_Winters_Damped
+2027-02,331975.41852365213,,,Holt_Winters_Damped
+2027-03,290760.26459285093,,,Holt_Winters_Damped
+2027-04,268928.5744913247,,,Holt_Winters_Damped
+2027-05,253553.46772796076,,,Holt_Winters_Damped
