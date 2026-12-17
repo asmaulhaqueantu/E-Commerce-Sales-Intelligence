@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data and generated outputs
+data/raw/*.csv
+outputs/*.csv
+outputs/*.png
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+.pytest_cache/
+outputs/
+.env
+
+*.pbix
