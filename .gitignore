@@ -22,3 +22,13 @@ outputs/
 .env
 
 *.pbix
+
+# Private report models, raw exports, and local archives
+data/raw/*
+!data/raw/.gitkeep
+*.pbit
+*.pbip
+*.pbix
+*.zip
+*.log
+.env.*
