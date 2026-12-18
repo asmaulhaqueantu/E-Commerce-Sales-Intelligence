@@ -132,6 +132,36 @@ The existing Power BI report has five pages, verified from the saved report defi
 
 The original PBIX is retained separately and unchanged. Its visual definitions were inspected; live rendering, model refresh and DAX filter context were not verified in this environment. The historical dashboard reports approximately 9.40M complete-month sales, 2.69M forecast and 11.71% WAPE; updated saved Python results are 9.40M complete-month revenue, 2.72M forecast and 11.08% rolling WAPE. Do not present metrics from these different snapshots as one synchronized report. See [dashboard walkthrough and publication guidance](dashboard/README.md).
 
+### Power BI Dashboard Gallery
+
+> **Note:** These screenshots represent the existing Power BI dashboard snapshot. Sales and customer data are synthetic. Forecasting and segmentation results may differ from the updated Python pipeline. Marketing ROAS and CAC are illustrative and should not be interpreted as verified business performance.
+
+#### Executive Overview
+
+![Executive Overview](dashboard/screenshots/executive%20overview.png)
+
+#### Sales Forecasting & Analysis
+
+![Sales Forecasting](dashboard/screenshots/sales%20forecast.png)
+
+*Historical forecast snapshot; prediction intervals have not been independently validated.*
+
+#### Customer Segmentation & RFM Analysis
+
+![Customer Segmentation](dashboard/screenshots/customer%20segmentation.png)
+
+#### Marketing Performance & Analytics
+
+![Marketing Analytics](dashboard/screenshots/marketing%20performance.png)
+
+*Campaign attribution and revenue-based marketing metrics are illustrative.*
+
+#### Model Performance & Evaluation
+
+![Model Performance](dashboard/screenshots/model%20performance.png)
+
+*The dashboard displays the earlier 11.71% WAPE result; the updated Python pipeline reports 11.08% mean rolling WAPE.*
+
 ## 7. Business recommendations
 
 - Use the forecast as a demand-planning scenario; review monthly errors and stock constraints before commitments.
